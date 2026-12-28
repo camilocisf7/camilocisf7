@@ -1,6 +1,21 @@
-## Hello, 
 
-<!--
-**camilocisf7/camilocisf7** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Economist & Data Analyst
 
-Economist with a background in logistics and operations, currently transitioning into data analytics. currently working on a data analytics bootcamp focused on Python, R, and SQL. 
+### About Me
+
+I'm an Economist focused on Data Analytics, Business Intelligence, and Machine Learning. I enjoy transforming raw data into meaningful insights and building data-driven solutions that simplify processes and support better decision-making.
+
+Currently, I'm working on data cleaning, exploratory data analysis, interactive dashboards, and process automation using tools such as Python, SQL, Tableau, and Power BI.
+
+This GitHub profile is a collection of projects, experiments, and practical applications where I showcase my analytical skills, technical knowledge, and continuous learning journey.
+
+### Technical Skills
+
+- **Languages:** Python, SQL, R
+
+- **Data Analysis:** Pandas, NumPy, Matplotlib, Seaborn
+
+- **Visualization:** Tableau, Power BI, Excel
+
+- **Tools:** Git, GitHub, Jupyter Notebook, Google Colab
+
