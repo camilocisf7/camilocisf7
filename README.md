@@ -9,15 +9,6 @@ Currently, I'm working on data cleaning, exploratory data analysis, interactive 
 
 This GitHub profile is a collection of projects, experiments, and practical applications where I showcase my analytical skills, technical knowledge, and continuous learning journey.
 
-### Technical Skills
-
-- **Languages:** Python, SQL, R
-
-- **Data Analysis:** Pandas, NumPy, Matplotlib, Seaborn
-
-- **Visualization:** Tableau, Power BI, Excel
-
-- **Tools:** Git, GitHub, Jupyter Notebook, Google Colab
 ------------------------------------------------------------------------
 
 
@@ -59,15 +50,6 @@ Currently, I'm working on data cleaning, exploratory data analysis, interactive 
 
 This GitHub profile is a collection of projects, experiments, and practical applications where I showcase my analytical skills, technical knowledge, and continuous learning journey.
 
-### Technical Skills
-
-- **Languages:** Python, SQL, R
-
-- **Data Analysis:** Pandas, NumPy, Matplotlib, Seaborn
-
-- **Visualization:** Tableau, Power BI, Excel
-
-- **Tools:** Git, GitHub, Jupyter Notebook, Google Colab
 
 <br clear="right">
 
