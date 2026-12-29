@@ -86,7 +86,7 @@ This GitHub profile is a collection of projects, experiments, and practical appl
 
 <p align="center">
 
-<img src="https://streak-stats.demolab.com?user=YOUR_USERNAME&amp;theme=dark&amp;hide_border=true&amp;background=000000&amp;ring=FFFFFF&amp;fire=FFFFFF&amp;currStreakLabel=FFFFFF" alt="Contribution streak"/>
+<img src="https://streak-stats.demolab.com?user=camilocisf7&amp;theme=dark&amp;hide_border=true&amp;background=000000&amp;ring=FFFFFF&amp;fire=FFFFFF&amp;currStreakLabel=FFFFFF" alt="Contribution streak"/>
 
 </p>
 
