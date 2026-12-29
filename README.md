@@ -86,13 +86,13 @@ This GitHub profile is a collection of projects, experiments, and practical appl
 
 <p align="center">
 
-<img src="https://streak-stats.demolab.com?user=camilocisf7&amp;theme=dark&amp;hide_border=true&amp;background=000000&amp;ring=FFFFFF&amp;fire=FFFFFF&amp;currStreakLabel=FFFFFF" alt="Contribution streak"/>
+<img src="https://streak-stats.demolab.com?user=camilocisf7&amp;theme=dark&amp;hide_border=true&amp;background=0d1117&amp;ring=FFFFFF&amp;fire=FFFFFF&amp;currStreakLabel=FFFFFF" alt="Contribution streak"/>
 
 </p>
 
 ## Activity
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=camilocisf7&amp;bg_color=000000&amp;color=ffffff&amp;line=ffffff&amp;point=aaaaaa&amp;hide_border=true" alt="Contribution graph" width="100%"/>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=camilocisf7&amp;bg_color=0d1117&amp;color=ffffff&amp;line=ffffff&amp;point=aaaaaa&amp;hide_border=true" alt="Contribution graph" width="100%"/>
 
 <img src="assets/footer.png" alt="Layered point-cloud ridges and bars" width="100%"/>
 
