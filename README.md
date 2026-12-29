@@ -20,7 +20,7 @@ This GitHub profile is a collection of projects, experiments, and practical appl
 - **Tools:** Git, GitHub, Jupyter Notebook, Google Colab
 ------------------------------------------------------------------------
 
-editor_options: markdown: wrap: 72 ---
+
 
 <p align="center">
 
