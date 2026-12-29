@@ -92,7 +92,7 @@ This GitHub profile is a collection of projects, experiments, and practical appl
 
 ## Activity
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_USERNAME&amp;bg_color=000000&amp;color=ffffff&amp;line=ffffff&amp;point=aaaaaa&amp;hide_border=true" alt="Contribution graph" width="100%"/>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=camilocisf7&amp;bg_color=000000&amp;color=ffffff&amp;line=ffffff&amp;point=aaaaaa&amp;hide_border=true" alt="Contribution graph" width="100%"/>
 
 <img src="assets/footer.png" alt="Layered point-cloud ridges and bars" width="100%"/>
 
